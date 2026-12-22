@@ -8,7 +8,7 @@
       <a href="https://github.com/ogutierrezmax">
         <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00F0FF" />
       </a>
-      <a href="https://www.linkedin.com/in/max-gutierrez-149885422/">
+      <a href="https://www.linkedin.com/in/max-gutierrez-306900158/">
         <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
       </a>
       <a href="mailto:ogutierrezmax@gmail.com">
